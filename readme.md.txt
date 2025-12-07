@@ -1,0 +1,1 @@
+Familiarizarea studenților cu lucrul în Git și GitHub: inițializarea unui repozitoriu, urmărirea modificărilor, gestionarea versiunilor, rezolvarea conflictelor și utilizarea fluxurilor de colaborare prin repository-uri remote.
